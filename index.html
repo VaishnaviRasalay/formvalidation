@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form validation</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <h3>Form Validation</h3>
+    <form class="signup">
+        <div>
+        <label for="name">Name</label>
+        <input type="text" name="name"id="name" placeholder="Enter name">
+        <div id="nameError" class="error"></div>
+        </div>
+        <div>
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" placeholder="Enter email">
+        <div id="emailError" class="error"></div>
+        </div>
+        <div>
+        <label for="password">Password</label>
+        <input type="password" name="password" id="password" >
+        <div id="passwordError" class="error"></div>
+        </div>
+        <div>
+        <label for="cpassword">ConfirmPassword</label>
+        <input type="password"  name="cpassword"id="cpassword" >
+        <div id="cpasswordError" class="error"></div>
+        </div>
+        <div>
+        <label for="pno">Phone number</label>
+        <input type="tel" id="pno" name="pno">
+        <div id="pnoError" class="error"></div>
+        </div>
+        <input type="submit" id="submit">
+        <div id="submiting"></div>
+    </form>
+    <script src="javascript.js"></script>
+</body>
+
+</html>
